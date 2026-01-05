@@ -1,28 +1,37 @@
-# 📊 Dashboard & Live Link
+# 📊 Dashboard & Insights
 
-This page provides access to the deployed dashboard for the **Hotel Revenue Analytics & Prediction** project.
+This page describes the deployed dashboard and the key insights derived from the **Hotel Revenue Analytics & Prediction** project.
 
 ---
 
 ## 🌐 Live Dashboard
 
-The application is deployed using **Streamlit Cloud**.
+The application is deployed using **Streamlit Cloud** and can be accessed here:
 
-👉 **Live App Link:**  
-#### https://hotel-revenue-analytics-prediction-zlqmiyzrsqefaz3dxgyyfz.streamlit.app/
----
-
-## 📌 What the Dashboard Shows
-
-- Revenue KPIs and summary metrics  
-- Booking and revenue trend analysis  
-- Interactive filters for exploration  
-- Revenue prediction based on user inputs  
+👉 **Live App:**  
+#### https://hotel-revenue-analytics-prediction-zlqmiyzrsqefaz3dxgyyfz.streamlit.app/ 
 
 ---
 
-## 💼 Usage
+## 📌 Dashboard Features
 
-- Open the live link above
-- Adjust input parameters
-- View predicted revenue and insights in real time
+- Revenue overview KPIs
+- Booking and revenue trend analysis
+- Interactive filters for data exploration
+- Revenue prediction based on user inputs
+
+---
+
+## 📈 Key Insights
+
+- Seasonal trends significantly impact hotel revenue
+- Certain room types contribute more to overall revenue
+- Booking lead time influences pricing and demand
+
+---
+
+## 💼 Business Value
+
+- Enables hotel managers to forecast revenue accurately
+- Supports data-driven pricing and operational decisions
+- Improves planning and demand management
