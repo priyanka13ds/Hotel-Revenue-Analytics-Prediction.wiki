@@ -24,7 +24,7 @@ This repository delivers a complete data science workflow:
 - **Data Cleaning & Transformation** using Pandas  
 - **Machine Learning Model** for revenue prediction  
 - **Interactive Dashboard** with Streamlit  
-- **Model Persistence** with pickle  
+- **Model Persistence** with Joblib 
 - **Easy Deployment** on Streamlit Cloud
 
 ---
