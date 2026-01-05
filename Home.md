@@ -60,4 +60,5 @@ This repository delivers a complete data science workflow:
 ## 📖 Wiki Navigation
 
 - [Project Workflow](Project-Workflow)
+- [Setup & Run Guide](Setup-&-Run-Guide)
 
