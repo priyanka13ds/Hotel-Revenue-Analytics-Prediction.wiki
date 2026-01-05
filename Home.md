@@ -55,4 +55,9 @@ This repository delivers a complete data science workflow:
 ├── model_features.pkl
 └── revenue_model_compressed.pkl
 ```
+---
+
+## 📖 Wiki Navigation
+
+- [Project Workflow](Project-Workflow)
 
