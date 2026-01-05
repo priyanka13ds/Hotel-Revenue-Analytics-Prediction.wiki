@@ -43,3 +43,14 @@ This repository delivers a complete data science workflow:
 ## ⛓ Repository Contents
 
 
+├── 1.Data_Generation.ipynb
+├── 2.Data Manipulation Using Pandas.ipynb
+├── 3.Data_cleaning.ipynb
+├── 4.Exploratory_data_analysis.ipynb
+├── 5.Feature Engineering.ipynb
+├── 6.Model_Evaluation.ipynb
+├── Hotel_bookings_MLdata.csv
+├── app.py
+├── requirements.txt
+├── model_features.pkl
+└── revenue_model_compressed.pkl
