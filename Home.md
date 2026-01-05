@@ -42,7 +42,7 @@ This repository delivers a complete data science workflow:
 
 ## ⛓ Repository Contents
 
-
+```
 ├── 1.Data_Generation.ipynb
 ├── 2.Data Manipulation Using Pandas.ipynb
 ├── 3.Data_cleaning.ipynb
@@ -54,3 +54,5 @@ This repository delivers a complete data science workflow:
 ├── requirements.txt
 ├── model_features.pkl
 └── revenue_model_compressed.pkl
+```
+
